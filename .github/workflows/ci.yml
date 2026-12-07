@@ -48,7 +48,7 @@ jobs:
         repository: alphagov/publishing-api
         ref: main
         path: tmp/publishing-api
-    - uses: ruby/setup-ruby@e8944e80fb94b20106697132f8c20c665fab29e9 # v1.325.0
+    - uses: ruby/setup-ruby@dded702b094698505298fa97dd589e6cd7f0db38 # v1.347.0
       with:
         ruby-version: ${{ matrix.ruby }}
         bundler-cache: true
